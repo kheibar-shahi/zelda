@@ -1,0 +1,13 @@
+@ZeldaApi_HostAddress = http://localhost:5151
+
+GET {{ZeldaApi_HostAddress}}/api/characters
+Accept: application/json
+
+###
+
+POST {{ZeldaApi_HostAddress}}/api/characters
+Content-Type: application/json
+
+{ "name": "Link" }
+
+###
